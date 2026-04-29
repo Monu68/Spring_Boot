@@ -31,7 +31,6 @@ public class RefreshToken {
 
     @OneToOne
     @JoinColumn(name = "id", referencedColumnName = "user_id")
-
     private UserInfo userInfo;
 
 
